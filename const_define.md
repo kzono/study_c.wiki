@@ -14,4 +14,5 @@ C言語で定数を定義する方法
 
 実際にサンプルコードを書いて、サイズを比べてみた。
 
-[]()
+[main.c](study_c/const_define/ary_size/main.c)
+
